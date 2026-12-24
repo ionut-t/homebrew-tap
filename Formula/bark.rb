@@ -7,23 +7,23 @@ class Bark < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ionut-t/bark/releases/download/v2.47.0/bark-darwin-arm64"
-      sha256 "cbd181f6dc51ef06ab0f815d5461bc093b1a7613c593c3cb1c51c342d4fd9f03"
+      url "https://github.com/ionut-t/bark/releases/download/v2.48.0/bark-darwin-arm64"
+      sha256 "854f22fd6eb563e2a5bf7b817900d038880a1d8851195a126db07f9ea718302e"
     end
     on_intel do
-      url "https://github.com/ionut-t/bark/releases/download/v2.47.0/bark-darwin-amd64"
-      sha256 "09353ff797230a211f1c95b78f7253106145e1db626d8b4878fbb4d78df42ee8"
+      url "https://github.com/ionut-t/bark/releases/download/v2.48.0/bark-darwin-amd64"
+      sha256 "4722b6b508484f734bccc4456994348a0bb5fc8fe35214634e85eb50e4a53cbf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ionut-t/bark/releases/download/v2.47.0/bark-linux-arm64"
-      sha256 "9bdbe919f93f6ba805dcc548723c376e57827bba31b8aa7efa2d80dce6dd9ccf"
+      url "https://github.com/ionut-t/bark/releases/download/v2.48.0/bark-linux-arm64"
+      sha256 "90914a938e382af2e8a5219f0dfc3d499ea438450f79587432a891ccd149b88e"
     end
     on_intel do
-      url "https://github.com/ionut-t/bark/releases/download/v2.47.0/bark-linux-amd64"
-      sha256 "dd74b4cd1cdf76144d1f303ba33f690fb46c40c6e403d4c59a425201b7cf4eff"
+      url "https://github.com/ionut-t/bark/releases/download/v2.48.0/bark-linux-amd64"
+      sha256 "b98cb1830fe300df361affb7ada10f3968c4267fdb890ff7b2c28925c6d1a314"
     end
   end
 
